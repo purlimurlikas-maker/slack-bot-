@@ -2,6 +2,7 @@ require("dotenv").config();
 const axios = require("axios");
 const cron = require("node-cron");
 
+
 const { App } = require("@slack/bolt");
 
 const app = new App({
@@ -62,6 +63,14 @@ app.command("/christianbot-bible", async ({ ack, respond }) => {
   });
 });
 
+
+
+
+
+const { WebClient } = require("@slack/web-api");
+
+const client = new WebClient(process.env.SLACK_BOT_TOKEN);
+const CHANNEL = process.env.CHANNEL;
 
 const verses = [
   "genesis 1:1",
@@ -229,7 +238,7 @@ const verses = [
   "joel 2:29",
   "joel 3:16",
   "john 1:12",
-  "nohn 10:28",
+  "john 10:28",
   "john 11:25-26",
   "john 12:26",
   "john 14:12",
@@ -432,5 +441,24 @@ const verses = [
   "hosea 14:4",
 ]
 
+async function run() {
+  const day = Math.floor(Date.now() / 86400000);
+  const ref = verses[day % verses.length];
 
+  try {
+    const res = await fetch("https://bible-api.com/" + encodeURIComponent(ref));
+    const data = await res.json();
 
+    await client.chat.postMessage({
+      channel: process.env.CHANNEL,
+      text: `Here is our daily Bread:\n*${data.reference}* — ${data.text.trim()}`,
+    });
+  } catch (err) {
+    await client.chat.postMessage({
+      channel: process.env.CHANNEL,
+      text: "Isaiah 7:14 — Therefore the Lord himself will give you a sign: Behold, the virgin shall conceive and bear a son, and shall call his name Immanuel.",
+    });
+  }
+}
+
+cron.schedule("0 8 * * *", run, { timezone: "Europe/Tallinn" });
