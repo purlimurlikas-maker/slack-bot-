@@ -19,12 +19,6 @@ app.command("/christianbot-ping", async ({ command, ack, respond }) => {
 });
 
 
-(async () => {
-  await app.start();
-  console.log("bot is running!");
-})();
-
-
 app.command("/christianbot-help", async ({ ack, respond }) => {
   await ack();
   await respond({
@@ -64,7 +58,10 @@ app.command("/christianbot-bible", async ({ ack, respond }) => {
 });
 
 
-
+(async () => {
+  await app.start();
+  console.log("bot is running!");
+})();
 
 
 const { WebClient } = require("@slack/web-api");
