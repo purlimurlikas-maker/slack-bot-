@@ -18,7 +18,7 @@ I used Javascript to make it, and it runs on Nest.
 
 <h3>Why did I make a Christian bot?</h3>
 
-I was just chatting with my fellow Christians on Slack in the #christians channel one day, and I asked "Can someone make a Slack bot to comment the verse of the day every day?" and then I decided that, you know what? That person is going to be me.
+I was just chatting with my fellow Christians on Slack in the #christians channel one day, and I asked "Can someone make a Slack bot to comment the verse of the day every day?" and then I decided that, "You know what? that person is going to be me".
 I also wanted to try making a Slack Bot again, because the first time... well I ran into some problems.
 
 <h3>Credits</h3> I used the guide https://stardance.hackclub.com/missions/slack-bot/guide, and I used AI to get some of my code working, explain how functions work and how I actually need to use them, to answer many of my questions, to help fix my problems and finally to help me get my bot running on Nest when I was having errors. I also got some help from people in the #Nest-help channel, and #code channel. 
