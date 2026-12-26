@@ -1,6 +1,7 @@
-<h2>Christianbot (Biblebot)</h2> - a Slack Bot, which sends a bible verse into the Hack Club workspace #christians channel every day at 8 a.m. Tallinn time. It also has a couple of different slash commands.
+<h2>Christianbot (Biblebot)</h2> is a Slack Bot, which sends a bible verse into the Hack Club workspace #christians channel every day at 8 a.m. Tallinn time. It also has a couple of different slash commands.
 
 <img width="686" height="436" alt="Screenshot 2026-12-25 at 20 25 58" src="https://github.com/user-attachments/assets/03b38661-1129-4df8-84c2-6b91b2467564" />
+<img width="948" height="266" alt="Screenshot 2026-12-26 at 14 24 48" src="https://github.com/user-attachments/assets/17fc46b6-f35b-4061-b884-f0df9c728573" />
 
 Try the commands in the Hack club workspace bot-spam channel: https://hackclub.enterprise.slack.com/archives/C0P5NE354
 
@@ -20,4 +21,4 @@ I used Javascript to make it, and it runs on Nest.
 I was just chatting with my fellow Christians on Slack in the #christians channel one day, and I asked "Can someone make a Slack bot to comment the verse of the day every day?" and then I decided that, you know what? That person is going to be me.
 I also wanted to try making a Slack Bot again, because the first time... well I ran into some problems.
 
-<h3>Credits</h3>: I used the guide https://stardance.hackclub.com/missions/slack-bot/guide, and I used AI to get some of my commands' code working, to answer many of my questions, to help fix my problems and finally to help me get my bot running on Nest when I was having errors. I also got some help from people in the #Nest-help channel, and #code channel. 
+<h3>Credits</h3> I used the guide https://stardance.hackclub.com/missions/slack-bot/guide, and I used AI to get some of my code working, explain how functions work and how I actually need to use them, to answer many of my questions, to help fix my problems and finally to help me get my bot running on Nest when I was having errors. I also got some help from people in the #Nest-help channel, and #code channel. 
